@@ -4,7 +4,7 @@ A modern, responsive personal portfolio website showcasing my software developme
 
 ## Live Portfolio
 
-🌐 **Portfolio:** https://developer-portfolio-9w0m.bolt.host
+🌐 **Portfolio:** https://kgotatso-portfolio.vercel.app/
 
 ## About Me
 
